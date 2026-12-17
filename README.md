@@ -38,8 +38,8 @@ The site does not use a backend, database or live health data API.
 ## Run locally
 
 ```bash
-git clone https://github.com/salehbedda/Covid-19-Documentation.git
-cd Covid-19-Documentation
+git clone https://github.com/salehbedda/covid-19-awareness-website.git
+cd covid-19-awareness-website
 ```
 
 Open `index.html` in a web browser. Alternatively, from the repository directory, serve it locally with Python:
